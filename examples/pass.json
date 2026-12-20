@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "budget": "8",
+  "reserve": "0.5",
+  "jobs": [
+    {
+      "id": "text-tasks",
+      "items": 100,
+      "max_attempts": 2,
+      "meters": [
+        {"id": "input", "quantity": 4000, "rate": "2", "rate_units": 1000000},
+        {"id": "output", "quantity": 1000, "rate": "8", "rate_units": 1000000}
+      ]
+    },
+    {
+      "id": "media-tasks",
+      "items": 12,
+      "max_attempts": 2,
+      "meters": [
+        {"id": "render", "quantity": 1, "rate": "0.1", "rate_units": 1}
+      ]
+    }
+  ]
+}
