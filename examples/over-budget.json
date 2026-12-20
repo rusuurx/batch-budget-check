@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "currency": "USD",
+  "budget": "3",
+  "reserve": "0.2",
+  "jobs": [
+    {
+      "id": "requests",
+      "items": 20,
+      "max_attempts": 3,
+      "meters": [
+        {"id": "request", "quantity": 1, "rate": "0.1", "rate_units": 1}
+      ]
+    }
+  ]
+}
